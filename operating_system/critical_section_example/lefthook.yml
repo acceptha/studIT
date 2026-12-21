@@ -1,0 +1,7 @@
+pre-commit:
+  parallel: true
+  commands:
+    gofmt:
+      run: test -z "$(gofmt -l .)" || (echo 'gofmt failed:' && gofmt -l . && exit 1)
+    golangci-lint:
+      run: golangci-lint run ./...
