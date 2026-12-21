@@ -80,7 +80,7 @@
 - 학교 회의 때 모든 사람을 대표할 수 있는 반장을 뽑는 것
 - 사설망 안의 컴퓨터는 NAT을 통해 외부와 통신
 
-![Private Network](ip_privateNetwork.png)
+![Private Network](img/ip_privateNetwork.png)
 
 ## NAT (Network Adress Translation; 네트워크 주소 변환)
 

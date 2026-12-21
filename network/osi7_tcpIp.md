@@ -27,7 +27,7 @@ OSI 7 계층과 TCP/IP 4계층에 대해 설명해보세요.
 ![OSI 7 Layer & TCP/IP 4 Layers](img/layer_74.png)
 ![OSI 7 Layer & TCP/IP 4 Layers](img/layer_74detail.png)
 ![Data Flow](img/layer_data1.png)
-![Data Flow](img/layer_data2.png)
+![Data Flow](img/layer_data2.jpg)
 ![Layer Data Flow](img/layer_encapsulation.webp)
 
 ## Physical vs Network Access (Link)

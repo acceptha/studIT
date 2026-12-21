@@ -24,7 +24,7 @@ CDN(Content Delivery Network)이란 무엇이며, 왜 사용하나요?
 
 # CDN 동작원리
 
-![Operating Principle](../img/cdn_flow.png)
+![Operating Principle](img/cdn_flow.png)
 
 > 비디오 스트리밍 서비스인 Netflix는 CDN을 사용하여 전 세계 사용자에게 고화질 비디오 콘텐츠를 빠르고 안정적으로 제공 
 > 각 지역의 사용자들은 가까운 엣지 서버에서 비디오 데이터를 스트리밍받아 지연 시간을 최소화하고 버퍼링을 줄임
